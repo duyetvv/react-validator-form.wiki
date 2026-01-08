@@ -38,24 +38,24 @@ The architecture is guided by the following principles:
 * Easy to reason about and debug
 
 ## 3. High-Level Architecture
-> > > ┌──────────────┐
-> > > │  UI Field    │  (Textbox, Input, etc.)
-> > > └──────┬───────┘
-> > >        │
-> > >        ▼
-> > > ┌──────────────┐
-> > > │  Validator   │  (Rule runner)
-> > > └──────┬───────┘
-> > >        │
-> > >        ▼
-> > > ┌──────────────┐
-> > > │ Rule Mapping │  (RuleKey → Rule Instance)
-> > > └──────┬───────┘
-> > >        │
-> > >        ▼
-> > > ┌──────────────┐
-> > > │  BaseRule    │  (Abstract rule contract)
-> > > └──────────────┘
+┌──────────────┐
+│  UI Field    │  (Textbox, Input, etc.)
+└──────┬───────┘
+       │
+       ▼
+┌──────────────┐
+│  Validator   │  (Rule runner)
+└──────┬───────┘
+       │
+       ▼
+┌──────────────┐
+│ Rule Mapping │  (RuleKey → Rule Instance)
+└──────┬───────┘
+       │
+       ▼
+┌──────────────┐
+│  BaseRule    │  (Abstract rule contract)
+└──────────────┘
 
 ## 4. Core Concepts
 4.1 BaseRule (Validation Contract)
